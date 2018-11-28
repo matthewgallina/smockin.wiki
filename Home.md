@@ -1,6 +1,4 @@
-### Installation
-
-TODO
+[Installation](https://github.com/mgtechsoftware/smockin/wiki/Installation)
 
 ### Hello World Mock
 

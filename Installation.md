@@ -1,13 +1,20 @@
 
 ## From source:
 
-1. Ensure you have **Java 8** and **Maven 3** installed (and available on your PATH).
+1. Ensure you have **Java 8** and **Maven 3** installed (and available on your PATH)
 2. Run: **git clone https://github.com/mgtechsoftware/smockin.git**
 3. Run: **install.sh**
 4. Run: **start.sh**
-5. Open **http://localhost:8000/** in your browser.
+5. Open **http://localhost:8000/** in your browser
 
 ## Using Binary:
 
-1. Go to www.smockin.com
-2. Download...
+1. Ensure you have **Java 8** installed (and available on your PATH)
+2. Open **http://www.smockin.com/#download** in your browser
+3. Download the Binary
+4. Unpack the zip file in a suitable location
+5. Run: **install.sh**
+6. Run: **start.sh**
+7. Open **http://localhost:8000/** in your browser
+
+

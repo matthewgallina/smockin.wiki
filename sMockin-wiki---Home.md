@@ -1,4 +1,4 @@
-## Welcome to the sMockin wiki!
+## Welcome!
 
 ### Installation
 

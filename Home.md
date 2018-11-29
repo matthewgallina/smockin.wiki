@@ -4,11 +4,16 @@
 
 ### Hello World API Mock
 
-[click here](https://github.com/mgtechsoftware/smockin/wiki/Hello-World-Mock)
+[click here](https://github.com/mgtechsoftware/smockin/wiki/Hello-World-API-Mock)
 
 ### Using Rules
 
+[click here](https://github.com/mgtechsoftware/smockin/wiki/Using-Rule)
+
 ### Using Proxy Mode
+
+[click here](https://github.com/mgtechsoftware/smockin/wiki/Using-Proxy-Mode)
 
 ### Enabling Multi User Mode
 
+[click here](https://github.com/mgtechsoftware/smockin/wiki/Enabling-Multi-User-Mode)

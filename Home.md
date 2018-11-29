@@ -8,7 +8,7 @@
 
 ### Using Rules
 
-[click here](https://github.com/mgtechsoftware/smockin/wiki/Using-Rule)
+[click here](https://github.com/mgtechsoftware/smockin/wiki/Using-Rules)
 
 ### Using Proxy Mode
 

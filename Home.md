@@ -2,7 +2,9 @@
 
 [click here](https://github.com/mgtechsoftware/smockin/wiki/Installation)
 
-### Hello World Mock
+### Hello World API Mock
+
+[click here](https://github.com/mgtechsoftware/smockin/wiki/Hello-World-Mock)
 
 ### Using Rules
 

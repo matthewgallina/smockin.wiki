@@ -8,11 +8,12 @@
 
 ### Simple API Mock: Applying Sequenced Responses
 
-[click here](https://github.com/mgtechsoftware/smockin/wiki/Applying-Sequences)
+[click here](https://github.com/mgtechsoftware/smockin/wiki/Simple-API-Mock:-Applying-Sequences)
+
 
 ### Simple API Mock: Applying Rules
 
-[click here](https://github.com/mgtechsoftware/smockin/wiki/Applying-Rules)
+[click here](https://github.com/mgtechsoftware/smockin/wiki/Simple-API-Mock:-Applying-Rules)
 
 ### Using Proxy Mode
 

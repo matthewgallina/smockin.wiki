@@ -6,10 +6,10 @@
 
 [click here](https://github.com/mgtechsoftware/smockin/wiki/API-Mock-Tutorial)
 
-### Using Proxy Mode
+### Running sMockin as a Proxy Server
 
 [click here](https://github.com/mgtechsoftware/smockin/wiki/Using-Proxy-Mode)
 
-### Enabling Multi User Mode
+### Enabling Team User Accounts
 
 [click here](https://github.com/mgtechsoftware/smockin/wiki/Enabling-Multi-User-Mode)

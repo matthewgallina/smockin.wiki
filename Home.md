@@ -8,7 +8,7 @@
 
 ### Running sMockin as a Proxy Server
 
-[click here](https://github.com/mgtechsoftware/smockin/wiki/Using-Proxy-Mode)
+[click here](https://github.com/mgtechsoftware/smockin/wiki/Running-sMockin-as-a-Proxy-Server)
 
 ### Enabling Team User Accounts
 

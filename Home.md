@@ -2,13 +2,17 @@
 
 [click here](https://github.com/mgtechsoftware/smockin/wiki/Installation)
 
-### Hello World API Mock
+### Creating a simple API Mock
 
 [click here](https://github.com/mgtechsoftware/smockin/wiki/Creating-a-simple-API-Mock)
 
-### Using Rules
+### Simple API Mock: Applying Sequenced Responses
 
-[click here](https://github.com/mgtechsoftware/smockin/wiki/Using-Rules)
+[click here](https://github.com/mgtechsoftware/smockin/wiki/Applying-Sequences)
+
+### Simple API Mock: Applying Rules
+
+[click here](https://github.com/mgtechsoftware/smockin/wiki/Applying-Rules)
 
 ### Using Proxy Mode
 

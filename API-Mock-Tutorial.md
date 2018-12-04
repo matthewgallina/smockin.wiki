@@ -10,6 +10,6 @@
 
 [click here](https://github.com/mgtechsoftware/smockin/wiki/API-Mock-Tutorial:-Applying-Rules)
 
-### External Feed
+### Feeding Responses Remotely
 
-[click here](https://github.com/mgtechsoftware/smockin/wiki/API-Mock-Tutorial:-External-Feed)
+[click here](https://github.com/mgtechsoftware/smockin/wiki/API-Mock-Tutorial:-Feeding-Responses-Remotely)

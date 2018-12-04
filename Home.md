@@ -2,9 +2,9 @@
 
 [click here](https://github.com/mgtechsoftware/smockin/wiki/Installation)
 
-### Simple API Mock Tutorial
+### API Mock Tutorial - Getting Started
 
-[click here](https://github.com/mgtechsoftware/smockin/wiki/Simple-API-Mock-Tutorial)
+[click here](https://github.com/mgtechsoftware/smockin/wiki/API-Mock-Tutorial)
 
 ### Using Proxy Mode
 

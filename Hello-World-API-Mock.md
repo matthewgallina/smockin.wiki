@@ -18,4 +18,8 @@
 
 * Click the **Add** button (which will close the window).
 * Finally click **Save** button on the **New HTTP Endpoint** page.
+* From the **HTTP** tab in the dashboard you should be able to see the new mock **/helloworld**. 
+* Clicking on this will reveal the **Deployment Status** to be **PENDING**.
+* To deploy this, click the **play** button to start the mock server.
 
+* Finally 

@@ -8,3 +8,7 @@
    * Ensure **HTTP Sequenced Based** is selected as the mock type.
 
 * Click the **Add Seq Response** button
+* In the **New Sequenced Response** window enter:
+
+   * **application/json** as the **Content Type**
+   * **200** as the **HTTP Status Code**

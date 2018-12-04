@@ -4,7 +4,7 @@
 
 ### Hello World API Mock
 
-[click here](https://github.com/mgtechsoftware/smockin/wiki/Hello-World-API-Mock)
+[click here](https://github.com/mgtechsoftware/smockin/wiki/Creating-a-simple-API-Mock)
 
 ### Using Rules
 

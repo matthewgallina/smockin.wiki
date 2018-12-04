@@ -2,7 +2,7 @@
 
 [click here](https://github.com/mgtechsoftware/smockin/wiki/Installation)
 
-### API Mock Tutorial - Getting Started
+###  Getting Started (API Mock Tutorial)
 
 [click here](https://github.com/mgtechsoftware/smockin/wiki/API-Mock-Tutorial)
 

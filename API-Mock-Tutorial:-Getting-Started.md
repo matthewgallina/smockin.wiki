@@ -1,3 +1,6 @@
+### This section provides step by step instructions of how to create a simple 'static' HTTP mock.
+
+***
 
 * Open **http://localhost:8000/** in your browser.
 * Under the **HTTP** tab click the **New HTTP Endpoint** button.

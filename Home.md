@@ -2,9 +2,9 @@
 
 [click here](https://github.com/mgtechsoftware/smockin/wiki/Installation)
 
-### Creating a simple API Mock
+### Simple API Mock: Getting Started
 
-[click here](https://github.com/mgtechsoftware/smockin/wiki/Creating-a-simple-API-Mock)
+[click here](https://github.com/mgtechsoftware/smockin/wiki/Simple-API-Mock:-Getting-Started)
 
 ### Simple API Mock: Applying Sequenced Responses
 

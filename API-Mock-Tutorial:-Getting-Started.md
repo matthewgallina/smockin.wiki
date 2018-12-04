@@ -33,6 +33,6 @@
 
 ### Next Step: 
 
-[Applying Sequenced Responses](https://github.com/mgtechsoftware/smockin/wiki/Simple-API-Mock:-Applying-Sequences)
+[Applying Sequenced Responses](https://github.com/mgtechsoftware/smockin/wiki/API-Mock-Tutorial:-Applying-Sequences)
 
 

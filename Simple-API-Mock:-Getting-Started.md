@@ -25,3 +25,11 @@
 * Finally to call the mock:
    1. Open a terminal window and run the cURL command: **curl -i -X GET http://localhost:8001/helloworld**
    2. Simply open a browser and go to http://localhost:8001/helloworld
+
+
+
+### Next Step: 
+
+[Applying Sequenced Responses](https://github.com/mgtechsoftware/smockin/wiki/Simple-API-Mock:-Applying-Sequences)
+
+

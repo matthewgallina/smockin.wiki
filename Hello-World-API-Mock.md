@@ -12,3 +12,10 @@
 
    * **application/json** as the **Content Type**
    * **200** as the **HTTP Status Code**
+   * **{ "msg" : "Hello World!" }** in the **Response Body**
+   * Set **Occurrence** to **1**
+   * Leave the **Response Headers** empty.
+
+* Click the **Add** button (which will close the window).
+* Finally click **Save** button on the **New HTTP Endpoint** page.
+

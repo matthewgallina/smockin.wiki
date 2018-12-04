@@ -12,4 +12,4 @@
 
 ### Enabling Team User Accounts
 
-[click here](https://github.com/mgtechsoftware/smockin/wiki/Enabling-Multi-User-Mode)
+[click here](https://github.com/mgtechsoftware/smockin/wiki/Enabling-Team-User-Accounts)

@@ -18,8 +18,10 @@
 
 * Click the **Add** button (which will close the window).
 * Finally click **Save** button on the **New HTTP Endpoint** page.
-* From the **HTTP** tab in the dashboard you should be able to see the new mock **/helloworld**. 
-* Clicking on this will reveal the **Deployment Status** to be **PENDING**.
-* To deploy this, click the **play** button to start the mock server.
+* The new mock **/helloworld**, should now be present under the **HTTP** tab in the dashboard.
+* Clicking on this will reveal the **Deployment Status** of the mock to be **PENDING**.
+* To deploy this to the mock server, click the **play** button (or stop and then start if the server is already running).
 
-* Finally 
+* Finally to call the mock:
+   1. Open a terminal window and run the cURL command: **curl -i -X GET http://localhost:8001/helloworld**
+   2. Simply open a browser and go to http://localhost:8001/helloworld

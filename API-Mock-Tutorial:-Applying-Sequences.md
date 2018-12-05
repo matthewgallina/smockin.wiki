@@ -21,7 +21,13 @@ In this section we will explore how to use **Sequences** and apply this to the *
 
 ### Calling the Mock
 
-The **/helloworld** mock will have 2 possible responses 
+The **/helloworld** mock should now return 2 different responses.
+
+The 1st call should return **"Hello World!"**, whilst the 2nd and 3rd calls should then return **"Bonjour le Monde!"** (as we set the **Occurrence** to **2**).
+
+A 4th call will go back to the beginning of the list and therefore return **"Hello World!"**.
+
+Give it a try:
 
    - Open a terminal window and run the cURL command: curl -i -X GET http://localhost:8001/helloworld
    - Alternatively simply open a browser and go to http://localhost:8001/helloworld which should display the response.

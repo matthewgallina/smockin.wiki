@@ -1,5 +1,5 @@
 
-To help imitate real world behaviour, HTTP mocks can be configured to return different responses per call, using either **Sequences**, **Rules** or through an **External Feed**.
+To help imitate real world behaviour, HTTP mocks can be configured to return different responses per call, using either **Sequences**, **Rules** or via an **External Feed**.
 
 In this section we will explore how to use **Sequences** and apply this to the **/helloworld** mock creating under the [Getting Started](https://github.com/mgtechsoftware/smockin/wiki/API-Mock-Tutorial:-Getting-Started) step.
 
@@ -8,7 +8,15 @@ In this section we will explore how to use **Sequences** and apply this to the *
 * Open **http://localhost:8000/** in your browser.
 * Under the **HTTP** tab, locate the mock **/helloworld** and click the **View** button.
 * From the **HTTP Endpoint** page, click on the **Add Seq Response** button.
+* In the **New Sequenced Response** window enter:
 
+   * **application/json** as the **Content Type**
+   * **200** as the **HTTP Status Code**
+   * **{ "msg" : "Bonjour le Monde!" }** in the **Response Body**
+   * Set **Occurrence** to **2**
+   * Again, leave the **Response Headers** empty.
+
+* Click the **Add** button.
 
 
 TODO

@@ -27,9 +27,9 @@
 * To deploy the mock to the mock server, click the **play** button (or stop and then start if the server is already running).
 
 ### Calling the mock
-* Finally to call the mock:
-   1. Open a terminal window and run the cURL command: **curl -i -X GET http://localhost:8001/helloworld**
-   2. Simply open a browser and go to http://localhost:8001/helloworld
+
+   - Open a terminal window and run the cURL command: **curl -i -X GET http://localhost:8001/helloworld**
+   - Alternatively simply open a browser and go to **http://localhost:8001/helloworld** which should display the response. 
 
 
 

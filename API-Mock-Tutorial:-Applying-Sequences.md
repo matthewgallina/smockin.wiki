@@ -19,3 +19,7 @@ In this section we will explore how to use **Sequences** and apply this to the *
 * Click the **Add** button and then lastly the **Save** button.
 * Finally from the dashboard restart the mock server.
 
+### Calling the Mock
+   1. Open a terminal window and run the cURL command: **curl -i -X GET http://localhost:8001/helloworld**
+   2. Simply open a browser and go to http://localhost:8001/helloworld
+

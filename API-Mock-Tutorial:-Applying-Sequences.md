@@ -16,7 +16,6 @@ In this section we will explore how to use **Sequences** and apply this to the *
    * Set **Occurrence** to **2**
    * Again, leave the **Response Headers** empty.
 
-* Click the **Add** button.
+* Click the **Add** button and then lastly the **Save** button.
+* Finally from the dashboard restart the mock server.
 
-
-TODO

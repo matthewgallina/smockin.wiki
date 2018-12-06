@@ -5,7 +5,7 @@ In this section we will explore how to use **Rules** to simulate a simple login 
 ***
 
 * Open **http://localhost:8000/** in your browser.
-* Under the **HTTP** tab click the **New HTTP Endpoint** button.
+* Under the **HTTP** tab click the **New HTTP Endpoint** button
 * From the **New HTTP Endpoint** page: 
 
    * Enter **/auth** under the **Path** field
@@ -25,10 +25,16 @@ What we have done so far is to define a default response which the **/auth** moc
    * **{ "token" : "15bcd1a0-187d-4d2d-ae18-1e836fd87648" }** in the **Response Body**
    * Leave the **Response Headers** empty.
 
+This response is what will be returned when the rule we are about to create is matched.
+
+* Click the **Add Rule Condition** button
+* In the **New Rule Condition** window:
+
+   * Select **Request Parameter** in the **Match On** field
+   * Enter the value **username** in the field just below this
+   * Select **Equals (TEXT)** in the **Comparator** field
 
 
-
-* Click the **Add Rule** button
 
 
 TODO

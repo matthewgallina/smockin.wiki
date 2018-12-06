@@ -51,6 +51,10 @@ This response is what will be returned when the rule we are about to create is m
 * Lastly click the **Save** button to create this mock.
 
 
+### Calling the Mock
 
+TODO
+
+### Next Step
 
 TODO

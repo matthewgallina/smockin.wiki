@@ -46,7 +46,11 @@ This response is what will be returned when the rule we are about to create is m
    * Leave the **Is Case Sensitive** checkbox unchecked
    * Click **Add Arg** button
 
-* Click the **Done** button
+* Click the **Done** button to close the **New Rule Condition** window
+* Click the **Add Rule** button to close the **New Rule** window 
+* Lastly click the **Save** button to create this mock.
+
+
 
 
 TODO

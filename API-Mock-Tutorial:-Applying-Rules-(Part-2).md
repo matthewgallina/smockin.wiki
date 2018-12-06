@@ -3,3 +3,8 @@ In the previous section [Applying Rules](https://github.com/mgtechsoftware/smock
 In this section we will look at extending the **/auth** endpoint with further rules.
 
 TODO
+
+
+### Next Step
+
+[Feeding Responses Remotely](https://github.com/mgtechsoftware/smockin/wiki/API-Mock-Tutorial:-Feeding-Responses-Remotely)

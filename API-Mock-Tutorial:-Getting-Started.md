@@ -2,7 +2,7 @@
 
 ***
 
-### Creating the mock
+### Creating the Mock
 * Open **http://localhost:8000/** in your browser.
 * Under the **HTTP** tab click the **New HTTP Endpoint** button.
 * From the **New HTTP Endpoint** page: 
@@ -26,7 +26,7 @@
 * Clicking on this will reveal the **Deployment Status** of the mock to either **OFFLINE** or **PENDING** if the mock server is already running.
 * To deploy the mock to the mock server, click the **play** button (or stop and then start if the server is already running).
 
-### Calling the mock
+### Calling the Mock
 
    - Open a terminal window and run the cURL command: **curl -i -X GET http://localhost:8001/helloworld**
    - Alternatively simply open a browser and go to **http://localhost:8001/helloworld** which should display the response. 

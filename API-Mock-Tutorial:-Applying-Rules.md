@@ -59,9 +59,9 @@ Give it a try:
 
    - Open a terminal window and run the cURL commands: 
 
-   - **curl -i -H 'Content-Type: application/x-www-form-urlencoded'  -d 'username=foo&password=letmein' -X POST http://localhost:8001/auth**
+      - **curl -i -H 'Content-Type: application/x-www-form-urlencoded'  -d 'username=foo&password=foobar' -X POST http://localhost:8001/auth**
 
-   - **curl -i -H 'Content-Type: application/x-www-form-urlencoded'  -d 'username=bob&password=letmein' -X POST http://localhost:8001/auth**
+      - **curl -i -H 'Content-Type: application/x-www-form-urlencoded'  -d 'username=bob&password=letmein' -X POST http://localhost:8001/auth**
 
 ### Next Step
 

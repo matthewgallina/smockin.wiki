@@ -33,8 +33,11 @@ This response is what will be returned when the rule we are about to create is m
    * Select **Request Parameter** in the **Match On** field
    * Enter the value **username** in the field just below this
    * Select **Equals (TEXT)** in the **Comparator** field
+   * Enter **bob** into the **Match Value** field
+   * Leave the **Is Case Sensitive** checkbox unchecked
+   * Lastly, click **Add Arg** button
 
-
+* Repeat 
 
 
 TODO

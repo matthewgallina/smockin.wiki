@@ -5,7 +5,7 @@ In this section we will explore how to use **Sequences** and apply this to the *
 
 ***
 
-### Updating the mock
+### Updating the Mock
 
 * Open **http://localhost:8000/** in your browser.
 * Under the **HTTP** tab, locate the mock **/helloworld** and click the **View** button.

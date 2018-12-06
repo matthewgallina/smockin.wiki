@@ -15,17 +15,14 @@ In this section we will explore how to use **Rules** to simulate a simple login 
    * Enter **401** into the **Default HTTP Status Code** field
    * Leave the reminaing fields blank
 
+What we have done so far is to define a default response which the **/auth** mock will return whenever none of rules have not been matched.
+
 * Next, click the **Add Rule** button
-
-
-
-* Click the **Add** button (which will close the window).
-* In the **New Sequenced Response** window enter:
+* In the **New Rule** window enter:
 
    * **application/json** as the **Content Type**
    * **200** as the **HTTP Status Code**
-   * **{ "msg" : "Hello World!" }** in the **Response Body**
-   * Set **Occurrence** to **1**
+   * **{ "token" : "15bcd1a0-187d-4d2d-ae18-1e836fd87648" }** in the **Response Body**
    * Leave the **Response Headers** empty.
 
 

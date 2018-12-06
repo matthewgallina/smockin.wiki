@@ -37,7 +37,16 @@ This response is what will be returned when the rule we are about to create is m
    * Leave the **Is Case Sensitive** checkbox unchecked
    * Lastly, click **Add Arg** button
 
-* Repeat 
+* Repeat this sequence of steps to add a 2nd condition:
+
+   * Select **Request Parameter** in the **Match On** field
+   * Enter the value **password** in the field just below this
+   * Select **Equals (TEXT)** in the **Comparator** field
+   * Enter **letmein** into the **Match Value** field
+   * Leave the **Is Case Sensitive** checkbox unchecked
+   * Click **Add Arg** button
+
+* Click the **Done** button
 
 
 TODO

@@ -4,6 +4,8 @@ In this section we will explore how to use **Rules** to simulate a simple login 
 
 ***
 
+### Creating the mock
+
 * Open **http://localhost:8000/** in your browser.
 * Under the **HTTP** tab click the **New HTTP Endpoint** button
 * From the **New HTTP Endpoint** page: 

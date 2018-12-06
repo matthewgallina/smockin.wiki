@@ -27,6 +27,6 @@
 6. Open **http://localhost:8000/** in your browser
 
 
-### Next 
+### Next Step: 
 [API Mock Tutorial](https://github.com/mgtechsoftware/smockin/wiki/API-Mock-Tutorial)
 

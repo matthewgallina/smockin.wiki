@@ -65,4 +65,4 @@ Give it a try:
 
 ### Next Step
 
-[Applying Rules: Part 2](https://github.com/mgtechsoftware/smockin/wiki/Applying-Rules:-Part-2)
+[Applying Rules: Part 2](https://github.com/mgtechsoftware/smockin/wiki/API-Mock-Tutorial:-Applying-Rules-(Part-2))

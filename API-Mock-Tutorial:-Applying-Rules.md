@@ -55,7 +55,9 @@ This response is what will be returned when the rule we are about to create is m
 
 ### Calling the Mock
 
-TODO
+Give it a try:
+
+   - Open a terminal window and run the cURL command: curl -i -H 'Content-Type: application/x-www-form-urlencoded'  -d 'username=bob&password=letmein' -X POST http://localhost:8001/auth
 
 ### Next Step
 

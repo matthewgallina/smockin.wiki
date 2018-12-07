@@ -61,11 +61,11 @@ Give it a try:
 
       - **curl -i -H 'Content-Type: application/x-www-form-urlencoded'  -d 'username=foo&password=foobar' -X POST http://localhost:8001/auth** 
 
-This should return a 401 response.
+      This should return a 401 response.
 
       - **curl -i -H 'Content-Type: application/x-www-form-urlencoded'  -d 'username=bob&password=letmein' -X POST http://localhost:8001/auth**
 
-This should return a 200 response with a token in the response body.
+      This should return a 200 response with a token in the response body.
 
 ### Next Step
 

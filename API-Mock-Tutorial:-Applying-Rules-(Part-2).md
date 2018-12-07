@@ -6,9 +6,16 @@ In this section we will look at extending the **/auth** endpoint by adding furth
 
 ### Updating the Mock
 
-* Open **http://localhost:8000/** in your browser.
-* Under the **HTTP** tab, locate the mock **/auth** and click the **View** button.
-* From the **HTTP Endpoint** page, click on the **Add Rules** button.
+* Open **http://localhost:8000/** in your browser
+* Under the **HTTP** tab, locate the mock **/auth** and click the **View** button
+* From the **HTTP Endpoint** page, click on the **Add Rule** button
+* In the **New Rule** window enter the following:
+
+   * **application/json** as the **Content Type**
+   * **400** as the **HTTP Status Code**
+   * **{"msg" : "username is required"}** in the **Response Body**
+
+* Next click on the **Add Rule Condition** button
 
 
 

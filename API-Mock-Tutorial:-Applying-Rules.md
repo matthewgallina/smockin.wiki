@@ -57,11 +57,15 @@ This response is what will be returned when the rule we are about to create is m
 
 Give it a try:
 
-   - Open a terminal window and run the cURL commands: 
+   - Open a terminal window and run the following cURL commands: 
 
-      - **curl -i -H 'Content-Type: application/x-www-form-urlencoded'  -d 'username=foo&password=foobar' -X POST http://localhost:8001/auth**
+      - **curl -i -H 'Content-Type: application/x-www-form-urlencoded'  -d 'username=foo&password=foobar' -X POST http://localhost:8001/auth** 
+
+This should return a 401 response.
 
       - **curl -i -H 'Content-Type: application/x-www-form-urlencoded'  -d 'username=bob&password=letmein' -X POST http://localhost:8001/auth**
+
+This should return a 200 response with a token in the response body.
 
 ### Next Step
 

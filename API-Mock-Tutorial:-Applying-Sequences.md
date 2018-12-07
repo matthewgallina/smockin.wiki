@@ -7,19 +7,19 @@ In this section we will explore how to use **Sequences** and apply this to the *
 
 ### Updating the Mock
 
-* Open **http://localhost:8000/** in your browser.
-* Under the **HTTP** tab, locate the mock **/helloworld** and click the **View** button.
-* From the **HTTP Endpoint** page, click on the **Add Seq Response** button.
+* Open **http://localhost:8000/** in your browser
+* Under the **HTTP** tab, locate the mock **/helloworld** and click the **View** button
+* From the **HTTP Endpoint** page, click on the **Add Seq Response** button
 * In the **New Sequenced Response** window enter:
 
    * **application/json** as the **Content Type**
    * **200** as the **HTTP Status Code**
    * **{ "msg" : "Bonjour le Monde!" }** in the **Response Body**
    * Set **Occurrence** to **2**
-   * Again, leave the **Response Headers** empty.
+   * Again, leave the **Response Headers** empty
 
 * Click the **Add** button and then lastly the **Save** button.
-* Finally from the dashboard restart the mock server.
+* Finally from the dashboard restart the mock server
 
 ### Calling the Mock
 

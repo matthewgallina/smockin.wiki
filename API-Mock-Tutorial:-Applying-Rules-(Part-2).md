@@ -15,7 +15,14 @@ In this section we will look at extending the **/auth** endpoint by adding furth
    * **400** as the **HTTP Status Code**
    * **{"msg" : "username is required"}** in the **Response Body**
 
-* Next click on the **Add Rule Condition** button
+* Click on the **Add Rule Condition** button
+* In the **New Rule Condition** window:
+
+   * Select **Request Parameter** in the **Match On** field
+   * Enter the value **username** in the field just below this
+   * Select **Is Missing** in the **Comparator** field
+   * Click **Add Arg** button
+
 
 
 

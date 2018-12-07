@@ -3,13 +3,13 @@
 ***
 
 ### Creating the Mock
-* Open **http://localhost:8000/** in your browser.
-* Under the **HTTP** tab click the **New HTTP Endpoint** button.
+* Open **http://localhost:8000/** in your browser
+* Under the **HTTP** tab click the **New HTTP Endpoint** button
 * From the **New HTTP Endpoint** page: 
 
    * Enter **/helloworld** under the **Path** field
    * Select **GET** under the **Method** field
-   * Ensure **HTTP Sequenced Based** is selected as the mock type.
+   * Ensure **HTTP Sequenced Based** is selected as the mock type
 
 * Click the **Add Seq Response** button
 * In the **New Sequenced Response** window enter:
@@ -18,13 +18,13 @@
    * **200** as the **HTTP Status Code**
    * **{ "msg" : "Hello World!" }** in the **Response Body**
    * Set **Occurrence** to **1**
-   * Leave the **Response Headers** empty.
+   * Leave the **Response Headers** empty
 
-* Click the **Add** button (which will close the window).
-* Finally click **Save** button on the **New HTTP Endpoint** page.
-* The new mock **/helloworld**, should now be present under the **HTTP** tab in the dashboard.
-* Clicking on this will reveal the **Deployment Status** of the mock to either **OFFLINE** or **PENDING** if the mock server is already running.
-* To deploy the mock to the mock server, click the **play** button (or stop and then start if the server is already running).
+* Click the **Add** button (which will close the window)
+* Finally click **Save** button on the **New HTTP Endpoint** page
+* The new mock **/helloworld**, should now be present under the **HTTP** tab in the dashboard
+* Clicking on this will reveal the **Deployment Status** of the mock to either **OFFLINE** or **PENDING** if the mock server is already running
+* To deploy the mock to the mock server, click the **play** button (or stop and then start if the server is already running)
 
 ### Calling the Mock
 

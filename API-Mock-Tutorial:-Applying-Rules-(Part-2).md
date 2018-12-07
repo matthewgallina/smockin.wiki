@@ -21,7 +21,11 @@ In this section we will look at extending the **/auth** endpoint by adding furth
    * Select **Request Parameter** in the **Match On** field
    * Enter the value **username** in the field just below this
    * Select **Is Missing** in the **Comparator** field
-   * Click **Add Arg** button
+   * Click the **Add Arg** button
+
+* Click the **Done** button and then the **Add Rule** button
+
+You should now see 2 rules in the **HTTP Endpoint** page with this latest rule in 2nd place in the list (i.e **Order** is **2**).
 
 
 

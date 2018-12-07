@@ -25,9 +25,11 @@ In this section we will look at extending the **/auth** endpoint by adding furth
 
 * Click the **Done** button and then the **Add Rule** button
 
-You should now see 2 rules in the **HTTP Endpoint** page with this latest rule in 2nd place in the list (i.e **Order** is **2**).
+You should now see 2 rules in the **HTTP Endpoint** page with this latest rule in 2nd place in the list (i.e **Order** is **2**). 
 
-
+* Looking closely at the rule in the list, you should be able to see 4 small icons; 2 arrows, a pause icon and a X. 
+* Click on the **up** arrow on the 400 rule (we just added) so this is moved to position 1 (i.e it becomes **Order** no **1**).
+* Lastly, click the **Save** button to update the mock.
 
 
 TODO

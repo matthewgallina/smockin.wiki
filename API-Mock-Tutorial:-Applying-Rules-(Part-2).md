@@ -32,7 +32,16 @@ You should now see 2 rules in the **HTTP Endpoint** page with this latest rule i
 * Lastly, click the **Save** button to update the mock.
 
 
-TODO
+
+### Calling the Mock
+
+Give it a try:
+
+   - Open a terminal window and run the following cURL command: 
+
+      - **curl -i -H 'Content-Type: application/x-www-form-urlencoded'  -d 'username=&password=foobar' -X POST http://localhost:8001/auth** 
+
+      This should return a 400 response stating the user is needed.
 
 
 ### Next Step

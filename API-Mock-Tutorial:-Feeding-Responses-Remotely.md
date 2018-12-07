@@ -1,1 +1,1 @@
-TODO
+In this section we will explore how to create a mock and feed in responses externally.

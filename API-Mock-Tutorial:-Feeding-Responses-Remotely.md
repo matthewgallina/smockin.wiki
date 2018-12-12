@@ -2,8 +2,8 @@ In this section we will explore how to create a mock that returns 'queued up' re
 
 To expand, this type of mock utilizes 2 endpoints:
 
-* The mock itself (i.e **GET /helloworld**), which the consumer will call.
-* An inbuilt endpoint **http://localhost:8000/proxy** which the responses **GET /helloworld** will eventually return are posted to.
+* The mock itself (i.e **GET /helloworld**), which the consumer will call to get any mock data.
+* An inbuilt service **/proxy** which the responses **GET /helloworld** will eventually return are posted to.
 
 ***
 

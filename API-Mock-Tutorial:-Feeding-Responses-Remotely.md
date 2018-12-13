@@ -36,7 +36,7 @@ To offer further explanation, this type of mock essentially utilizes 2 part:
 
          **curl -H "Content-Type: application/json" -X POST -d '{"path":"/welcome", "method":"GET", "httpStatusCode":200, "responseContentType":"application/json", "body":"{\"name\":\"Hello, the wait is now over\"}"}' http://localhost:8000/proxy**
 
-         OR 
+         **OR** 
 
       - From the dashboard, open the **/welcome** mock
       - Expand the **HTTP External Feed Tools** drop down box

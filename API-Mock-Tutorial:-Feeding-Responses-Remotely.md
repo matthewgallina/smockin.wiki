@@ -32,9 +32,18 @@ To offer further explanation, this type of mock essentially utilizes 2 part:
 
    - To supply a response, run the following command either:
 
-      - Run the command: **curl -H "Content-Type: application/json" -X POST -d '{"path":"/welcome", "method":"GET", "httpStatusCode":200, "responseContentType":"application/json", "body":"{\"name\":\"Hello, the wait is now over\"}"}' http://localhost:8000/proxy**
+      - Run the command: 
+
+         **curl -H "Content-Type: application/json" -X POST -d '{"path":"/welcome", "method":"GET", "httpStatusCode":200, "responseContentType":"application/json", "body":"{\"name\":\"Hello, the wait is now over\"}"}' http://localhost:8000/proxy**
+
+         OR 
 
       - From the dashboard, open the **/welcome** mock
-      - **HTTP External Feed Tools**
+      - Expand the **HTTP External Feed Tools** drop down box
+      - Enter the values:
+         - **application/json** into the **Content Type** field
+         - Enter **200** into the **HTTP Status Code** field
+         - Enter **{"name":"Hello, the wait is now over"}** into the **Response Body**
+      - Click the **Post Response** button
 
    You should finally see the message **{"name":"Hello, the wait is now over"}** appear as a response to the original call to  **/welcome**.

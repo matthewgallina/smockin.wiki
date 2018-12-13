@@ -19,9 +19,15 @@ To offer furtyher explanation, this type of mock essentially utilizes 2 part:
    * Leave **Long Polling Timeout** as **0**
 
 * Click the **Save** button
+* The new mock **/welcome**, should now be present under the **HTTP** tab in the dashboard
+* To deploy the mock to the mock server, click the **play** button (or stop and then start if the server is already running)
 
+### Calling the Mock
 
-TODO
+   - Open a terminal window and run the cURL command (or simply open a browser and go to **http://localhost:8001/welcome**): 
+      - **curl -i -X GET http://localhost:8001/welcome**
 
+   The call will remainn open awaiting a response from the mock server.
 
-curl -H "Content-Type: application/json" -X POST -d '{"path":"/wait", "method":"POST", "httpStatusCode":200, "responseContentType":"application/json", "body":"{\"name\":\"The wait is over\"}"}' http://localhost:8000/proxy
+   - Next run the following cURL command:
+      - **curl -H "Content-Type: application/json" -X POST -d '{"path":"/welcome", "method":"POST", "httpStatusCode":200, "responseContentType":"application/json", "body":"{\"name\":\"The wait is over\"}"}' http://localhost:8000/proxy**

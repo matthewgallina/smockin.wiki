@@ -3,7 +3,7 @@ In this section we will explore how to create a mock that returns 'queued up' re
 To offer further explanation, this type of mock essentially utilizes 2 part:
 
 * The mocked service itself (i.e **GET /helloworld**), which the consumer will call to get any mock data.
-* An inbuilt service **/proxy** which is used to feed in responses that are later returned by **GET /helloworld**, when called.
+* An inbuilt service **/proxy** which is used to feed in responses that are later returned by **GET /helloworld**, when called (posting to this inbuilt service can also be done from within the UI).
 
 ***
 
@@ -30,7 +30,11 @@ To offer further explanation, this type of mock essentially utilizes 2 part:
 
    The call to **/welcome** should remain open, awaiting a response from the mock server.
 
-   - To supply a response, run the following command:
-      - **curl -H "Content-Type: application/json" -X POST -d '{"path":"/welcome", "method":"GET", "httpStatusCode":200, "responseContentType":"application/json", "body":"{\"name\":\"Hello, the wait is now over\"}"}' http://localhost:8000/proxy**
+   - To supply a response, run the following command either:
+
+      - Run the command: **curl -H "Content-Type: application/json" -X POST -d '{"path":"/welcome", "method":"GET", "httpStatusCode":200, "responseContentType":"application/json", "body":"{\"name\":\"Hello, the wait is now over\"}"}' http://localhost:8000/proxy**
+
+      - From the dashboard, open the **/welcome** mock
+      - **HTTP External Feed Tools**
 
    You should finally see the message **{"name":"Hello, the wait is now over"}** appear as a response to the original call to  **/welcome**.

@@ -1,9 +1,9 @@
-In this section we will explore how to create a mock that returns 'queued up' responses, where the queued responses are fed in from an external source.
+In this section we will explore how to create a mock that returns 'queued up' responses which are fed in from an external source.
 
-To expand, this type of mock utilizes 2 endpoints:
+To offer furtyher explanation, this type of mock essentially utilizes 2 part:
 
-* The mock itself (i.e **GET /helloworld**), which the consumer will call to get any mock data.
-* An inbuilt service **/proxy** which the responses **GET /helloworld** will eventually return are posted to.
+* The mocked service itself (i.e **GET /helloworld**), which the consumer will call to get any mock data.
+* An inbuilt service **/proxy** which is used to feed in responses that are later returned by **GET /helloworld**, when called.
 
 ***
 

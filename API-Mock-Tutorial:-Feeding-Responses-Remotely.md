@@ -1,6 +1,6 @@
 In this section we will explore how to create a mock that returns 'queued up' responses which are fed in from an external source.
 
-To offer furtyher explanation, this type of mock essentially utilizes 2 part:
+To offer further explanation, this type of mock essentially utilizes 2 part:
 
 * The mocked service itself (i.e **GET /helloworld**), which the consumer will call to get any mock data.
 * An inbuilt service **/proxy** which is used to feed in responses that are later returned by **GET /helloworld**, when called.
@@ -24,10 +24,13 @@ To offer furtyher explanation, this type of mock essentially utilizes 2 part:
 
 ### Calling the Mock
 
-   - Open a terminal window and run the cURL command (or simply open a browser and go to **http://localhost:8001/welcome**): 
+   - Open a terminal window and run the cURL command: 
       - **curl -i -X GET http://localhost:8001/welcome**
+      (or simply open **http://localhost:8001/welcome** in a browser)
 
-   The call will remainn open awaiting a response from the mock server.
+   The call to **/welcome** should remain open, awaiting a response from the mock server.
 
-   - Next run the following cURL command:
-      - **curl -H "Content-Type: application/json" -X POST -d '{"path":"/welcome", "method":"POST", "httpStatusCode":200, "responseContentType":"application/json", "body":"{\"name\":\"The wait is over\"}"}' http://localhost:8000/proxy**
+   - To supply a response, run the following command:
+      - **curl -H "Content-Type: application/json" -X POST -d '{"path":"/welcome", "method":"GET", "httpStatusCode":200, "responseContentType":"application/json", "body":"{\"name\":\"Hello, the wait is now over\"}"}' http://localhost:8000/proxy**
+
+   You should finally see the message **{"name":"Hello, the wait is now over"}** appear as a response to the original call to  **/welcome**.

@@ -7,7 +7,19 @@ To offer furtyher explanation, this type of mock essentially utilizes 2 part:
 
 ***
 
+
 ### Creating the Mock
+* Open **http://localhost:8000/** in your browser
+* Under the **HTTP** tab click the **New HTTP Endpoint** button
+* From the **New HTTP Endpoint** page: 
+
+   * Enter **/welcome** under the **Path** field
+   * Select **GET** under the **Method** field
+   * Select **HTTP External Feed** as the mock type
+   * Leave **Long Polling Timeout** as **0**
+
+* Click the **Save** button
+
 
 TODO
 

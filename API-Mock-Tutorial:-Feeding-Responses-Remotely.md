@@ -27,7 +27,7 @@ To offer further explanation, this type of mock essentially utilizes 2 part:
    - Open a terminal window and run the cURL command: 
       - **curl -i -X GET http://localhost:8001/welcome**
 
-      (or simply open **http://localhost:8001/welcome** in a browser)
+         (or simply open **http://localhost:8001/welcome** in a browser)
 
 
    The call to **/welcome** should remain open, awaiting a response from the mock server.
@@ -44,7 +44,7 @@ To offer further explanation, this type of mock essentially utilizes 2 part:
          - Enter **{"name":"Hello, the wait is now over"}** into the **Response Body**
       - Click the **Post Response** button
 
-      **Using the /proxy endpoint*
+      **Using the /proxy endpoint**
 
       - Run the command: 
 

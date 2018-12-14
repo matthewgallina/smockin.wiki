@@ -1,3 +1,5 @@
+# sMockin Wiki and Help
+
 ### Installation
 
 [click here](https://github.com/mgtechsoftware/smockin/wiki/Installation)

@@ -1,4 +1,4 @@
-# sMockin Wiki and Help
+# sMockin Wiki & Help
 
 ### Installation
 

@@ -26,9 +26,9 @@
 
 [click here](https://github.com/mgtechsoftware/smockin/wiki/API-Mock-Tutorial:-Creating-Server-Sent-Events-(SSE))
 
-### Creating JMS (Queues/Topics)
+### Creating JMS (Queues & Topics)
 
-[click here](https://github.com/mgtechsoftware/smockin/wiki/API-Mock-Tutorial:-Creating-JMS-Queues-Topics)
+[click here](https://github.com/mgtechsoftware/smockin/wiki/API-Mock-Tutorial:-Creating-JMS-Queues-&-Topics)
 
 ### Creating FTP Repos
 

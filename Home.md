@@ -12,10 +12,14 @@
 
 [click here](https://github.com/mgtechsoftware/smockin/wiki/Running-sMockin-as-a-Proxy-Server)
 
+### Importing / Exporting Mocks
+
+[click here](https://github.com/mgtechsoftware/smockin/wiki/Importing-&-Exporting-Mocks)
+
 ### Enabling Team User Accounts
 
 [click here](https://github.com/mgtechsoftware/smockin/wiki/Enabling-Team-User-Accounts)
 
-### Importing / Exporting Mocks
+### Creating & Managing Team User Accounts
 
-[click here](https://github.com/mgtechsoftware/smockin/wiki/Importing-&-Exporting-Mocks)
+[click here](https://github.com/mgtechsoftware/smockin/wiki/Creating-&-Managing-Team-User-Accounts)

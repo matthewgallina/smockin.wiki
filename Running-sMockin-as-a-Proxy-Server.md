@@ -9,7 +9,7 @@ This can be useful in the following 2 scenarios:
 
 ***
 
-### Enabling sMockin Proxy Server
+### Enabling the sMockin Proxy Server
 * Open **http://localhost:8000/** in your browser
 * Go to the **HTTP** tab and click **(edit settings)**
 * In the **HTTP Mock Server Config** window, check the **Enable Proxy Server** checkbox.
@@ -21,7 +21,7 @@ This should enable both the HTTP mock server on port **8001** and the proxt serv
 
 ### Using the Proxy Server 
 
-We'll use the mock created in this guide for the demo below. 
+For this example we'll use the **/helloworld** mock created under the [Getting Started](https://github.com/mgtechsoftware/smockin/wiki/API-Mock-Tutorial:-Getting-Started) step.
 
    - Open a terminal window and run the cURL command: 
       - **curl -i -X GET http://localhost:8001/helloworld**

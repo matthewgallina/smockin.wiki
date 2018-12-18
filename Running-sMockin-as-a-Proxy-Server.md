@@ -23,8 +23,12 @@ This should enable both the HTTP mock server on port **8001** and the proxt serv
 
 For this example we'll use the **/helloworld** mock created under the [Getting Started](https://github.com/mgtechsoftware/smockin/wiki/API-Mock-Tutorial:-Getting-Started) step.
 
-   - Open a terminal window and run the cURL command: 
-      - **curl -i -X GET http://localhost:8001/helloworld**
+   - Open a terminal window: 
 
+      - Start by running the cURL command to ensure the **helloworld** mock is running:
+         - **curl -i -X GET http://localhost:8001/helloworld**
+
+      - Next try running the following cURL through the proxy:
+         - **curl -i -X GET http://localhost:8001/helloworld --proxy http://localhost:8010**
 
 

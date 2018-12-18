@@ -11,5 +11,11 @@ This can be useful in the following 2 scenarios:
 
 ### Starting the sMockin Proxy
 * Open **http://localhost:8000/** in your browser
+* Go to the **HTTP** tab and click **(edit settings)**
+* In the **HTTP Mock Server Config** window, check the **Enable Proxy Server** checkbox.
+* Click the **Save** button.
+* From the dashboard, click on the **play** button (or stop and then start if the server is already running) 
+
+This should enable both the HTTP mock server on port **8001** and the proxt server on **8010**.
 
 TODO

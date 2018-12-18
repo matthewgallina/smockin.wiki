@@ -25,10 +25,18 @@ For this example we'll use the **/helloworld** mock created under the [Getting S
 
    - Open a terminal window: 
 
-      - Start by running the cURL command to ensure the **helloworld** mock is running:
+      - Start by running the below cURL command to ensure the **helloworld** mock is running:
          - **curl -i -X GET http://localhost:8001/helloworld**
 
-      - Next try running the following cURL through the proxy:
+      This should return either **"Hello World!"** (or **"Bonjour le Monde!"** if you applied the sequence from the [Applying Sequenced Responses](https://github.com/mgtechsoftware/smockin/wiki/API-Mock-Tutorial:-Applying-Sequences) step).
+
+      - Next run the cURL command for this non-existant endpoint:
+         - **curl -i -X GET http://www.google.com/helloworld**
+
+      This should return a 404 response, indicating that the service does not exist.
+
+      - Finally try routing the same call through the sMockin proxy server:
+
          - **curl -i -X GET http://localhost:8001/helloworld --proxy http://localhost:8010**
 
 

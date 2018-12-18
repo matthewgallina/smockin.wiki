@@ -16,10 +16,6 @@
 
 [click here](https://github.com/mgtechsoftware/smockin/wiki/Importing-&-Exporting-Mocks)
 
-### Enabling Team User Accounts
+### Team User Accounts
 
-[click here](https://github.com/mgtechsoftware/smockin/wiki/Enabling-Team-User-Accounts)
-
-### Creating & Managing Team User Accounts
-
-[click here](https://github.com/mgtechsoftware/smockin/wiki/Creating-&-Managing-Team-User-Accounts)
+[click here](https://github.com/mgtechsoftware/smockin/wiki/Team-User-Accounts)

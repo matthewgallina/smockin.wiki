@@ -18,4 +18,4 @@
 
 ### Importing / Exporting Mocks
 
-[click here](https://github.com/mgtechsoftware/smockin/wiki/Importing-Exporting-Mocks)
+[click here](https://github.com/mgtechsoftware/smockin/wiki/Importing-&-Exporting-Mocks)

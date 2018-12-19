@@ -7,7 +7,6 @@ To offer further explanation, this type of mock essentially utilizes 2 part:
 
 ***
 
-<br />
 
 ### Creating the Mock
 * Open **http://localhost:8000/** in your browser

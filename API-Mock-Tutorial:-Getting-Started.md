@@ -1,4 +1,6 @@
-### This section provides step by step instructions of how to create a simple 'static' HTTP mock.
+This section provides step by step instructions of how to create a simple 'static' HTTP mock once you have sMockin successfully installed to your system.
+
+Details on how to install sMockin can be found here [Installation](https://github.com/mgtechsoftware/smockin/wiki/Installation)
 
 ***
 
@@ -26,6 +28,8 @@
 * Clicking on this will reveal the **Deployment Status** of the mock to either **OFFLINE** or **PENDING** if the mock server is already running
 * To deploy the mock to the mock server, click the **play** button (or stop and then start if the server is already running)
 
+<br />
+
 ### Calling the Mock
 
    - Open a terminal window and run the cURL command: 
@@ -33,7 +37,7 @@
 
    - Alternatively simply open a browser and go to **http://localhost:8001/helloworld** which should display the "Hello World!" json response. 
 
-
+<br />
 
 ### Next Step: 
 

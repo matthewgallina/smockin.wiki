@@ -22,6 +22,8 @@ To offer further explanation, this type of mock essentially utilizes 2 part:
 * The new mock **/welcome**, should now be present under the **HTTP** tab in the dashboard
 * To deploy the mock to the mock server, click the **play** button (or stop and then start if the server is already running)
 
+<br />
+
 ### Calling the Mock
 
    - Open a terminal window and run the cURL command: 

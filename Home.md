@@ -20,6 +20,6 @@
 
 [click here](https://github.com/mgtechsoftware/smockin/wiki/Team-User-Accounts)
 
-### Configuration & TroubleShooting
+### Configuration & Troubleshooting
 
-[click here](https://github.com/mgtechsoftware/smockin/wiki/Configuration-&-TroubleShooting)
+[click here](https://github.com/mgtechsoftware/smockin/wiki/Configuration-&-Troubleshooting)

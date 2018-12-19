@@ -52,6 +52,7 @@ This response is what will be returned when the rule we are about to create is m
 * Click the **Add Rule** button to close the **New Rule** window 
 * Lastly click the **Save** button to create this mock.
 
+<br />
 
 ### Calling the Mock
 
@@ -64,6 +65,8 @@ Open a terminal window and run the following cURL commands:
    - **curl -i -H 'Content-Type: application/x-www-form-urlencoded'  -d 'username=bob&password=letmein' -X POST http://localhost:8001/auth**
 
    This should return a 200 response with a token in the response body.
+
+<br />
 
 ### Next Step
 

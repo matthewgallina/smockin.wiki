@@ -1,5 +1,14 @@
+<br />
 
-### sMockin Start Up Modes
+### Logging Files
+
+sMockin's log files can be found here within your user home directory: **.smockin/log/smockin.log**
+
+If you continue to identify any issues within this file then please drop an email to **info@smockin.com**
+
+<br />
+
+### Start Up Modes
 
 To help development and debugging potential issues, sMockin can be started up using a number of different modes: 
 

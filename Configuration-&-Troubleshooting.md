@@ -3,10 +3,10 @@
 
 To help development and debugging potential issues, sMockin can be started up using a number of different modes: 
 
-* DEBUG               Allows remote debugging from port 8008.
-* INMEM               Uses an in-memory DB instead of the main DB.
-* RESET_SYS_ADMIN     Resets the System Admin user's password back to factory default.
-* CONSOLE             Runs sMockin in console view with DEBUG level logging.
+* **DEBUG**               Allows remote debugging from port 8008.
+* **INMEM**               Uses an in-memory DB instead of the main DB.
+* **RESET_SYS_ADMIN**     Resets the System Admin user's password back to factory default.
+* **CONSOLE**             Runs sMockin in console view with DEBUG level logging.
 
 Examples:
 

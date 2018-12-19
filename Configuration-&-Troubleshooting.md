@@ -1,6 +1,5 @@
-<br />
 
-### Logging Files
+### Log Files
 
 sMockin's log files can be found here within your user home directory: **.smockin/log/smockin.log**
 

@@ -31,7 +31,7 @@ You should now see 2 rules in the **HTTP Endpoint** page with this latest rule i
 * Click on the **up** arrow on the 400 rule (we just added) so this is moved to position 1 (i.e it becomes **Order** no **1**).
 * Lastly, click the **Save** button to update the mock.
 
-
+<br />
 
 ### Calling the Mock
 
@@ -41,6 +41,7 @@ Open a terminal window and run the following cURL command:
 
    This should return a 400 response stating the username is required.
 
+<br />
 
 ### Next Step
 

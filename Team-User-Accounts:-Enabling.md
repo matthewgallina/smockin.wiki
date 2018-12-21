@@ -14,6 +14,10 @@ You can verify **Multi User Mode** is enabled by looking for the below message i
 
 **"The application is running in 'Multi User Mode'"**
 
+<br />
+
+### Access
+
 Once started in this mode, the sMockin dashboard will only be accessible by logging in with user credentials.
 
 You can login and begin creating other user accounts using the **default system admin** account:
@@ -25,7 +29,11 @@ Please note any mocks that we're created prior to enabling 'Multi User Mode' wil
 
 <br />
 
-In 'multiple user mode', mock endpoints are uniquely distinguished between users by being served from a context path based on the user's username. To give an example of this, say the user 'bob' creates the mock HTTP endpoint 'GET /hello', once the mock server has been started this will be accessed like so:
+### User Context Paths
+
+In **multi user mode** mock endpoints are uniquely distinguished between users by being served from a **context path** based on the user's username. 
+
+To give an example of this, say the user 'bob' creates the mock HTTP endpoint 'GET /hello', once the mock server has been started this will be accessed like so:
 
 **curl -i -X GET http://localhost:8001/bob/hello**
 

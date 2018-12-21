@@ -1,4 +1,4 @@
-sMockin features an **Export / Import Manager** allowing to generate a dowloadable files of any mocks definitions created.
+sMockin features an **Import / Export Manager** allowing you to generate dowloadable files of any mock definitions created.
 
 This can be useful for:
 

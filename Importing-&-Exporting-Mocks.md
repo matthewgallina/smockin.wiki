@@ -22,6 +22,11 @@ This can be useful for:
 ### Importing Mocks
 
 * Open **http://localhost:8000/** in your browser
-* Go to the **HTTP** tab 
+* Go to the **HTTP** tab and click the **Import** button
+* From the **HTTP Import Manager** window select **sMockin** as the **Import Type**
+* Click the **Select sMockin File...** button and locate the sMockin export **zip** file you wish to import
+* Lastly click the **Start Import** button
 
-TODO
+A status report of how the import went will appear under the **Import Result** heading, informing you of what hs successfully been imported into sMockin.
+
+Once done close the **HTTP Import Manager** window to return to the dashboard which should reload displaying your refreshly imported mocks.

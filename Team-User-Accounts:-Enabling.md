@@ -35,8 +35,8 @@ In **multi user mode** mock endpoints are uniquely distinguished between users b
 
 To give an example of this, say the user **bob** creates the mock HTTP endpoint **GET /hello**, once the mock server has been started this mock will be accessible from the endpoint **/bob/hello** like so:
 
-**curl -i -X GET http://localhost:8001/bob/hello**
+- **curl -i -X GET http://localhost:8001/bob/hello**
 
 Any mocks created by the **system admin** user will continue to be accessible directly from the root context path **/hello** like so:
 
-**curl -i -X GET http://localhost:8001/hello**
+- **curl -i -X GET http://localhost:8001/hello**

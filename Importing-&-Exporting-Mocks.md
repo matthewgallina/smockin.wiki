@@ -11,13 +11,17 @@ This can be useful for:
 ### Exporting Mocks
 * Open **http://localhost:8000/** in your browser
 * Go to the **HTTP** tab 
-* From here expand and select any mocks you wish to export by enabling the respective checkbox
-* As soon as you have selected at least 1 mock this will enable the **Export** button.
-* Once you are happy with your selection click the **Export** button and then finally click **Continue** in the confirmation window prompt.
-* Depending on your browser this should now download or prompt you to download a **zip** file containing your selected mocks.
+* From here expand and select any mocks you wish to export by ticking the record's checkbox
+* (To export all mocks simply click the **select all** link)
+* As soon as you have selected at least 1 mock this will enable the **Export** button
+* Once you are happy with your selection click the **Export** button and then finally click the **Continue** button in the confirmation window that appears
+* Depending on your browser this should now download or prompt you to download a **zip** file containing your selected mocks
 
 <br />
 
 ### Importing Mocks
+
+* Open **http://localhost:8000/** in your browser
+* Go to the **HTTP** tab 
 
 TODO

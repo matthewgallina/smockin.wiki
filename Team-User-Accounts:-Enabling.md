@@ -29,7 +29,7 @@ Please note any mocks that we're created prior to enabling 'Multi User Mode' wil
 
 <br />
 
-### User Context Paths
+### Distinguishing User Mocks
 
 In **multi user mode** mock endpoints are uniquely distinguished between users by being served from a **context path** based on the user's **username**. 
 

@@ -22,8 +22,8 @@ Once started in this mode, the sMockin dashboard will only be accessible by logg
 
 You can login and begin creating other user accounts using the **default system admin** account:
 
-   username: **admin**
-   password: **admin**
+   - username: **admin**
+   - password: **admin**
 
 Please note any mocks that we're created prior to enabling 'Multi User Mode' will be automatically owned by the 'system admin' user.
 
@@ -31,12 +31,12 @@ Please note any mocks that we're created prior to enabling 'Multi User Mode' wil
 
 ### User Context Paths
 
-In **multi user mode** mock endpoints are uniquely distinguished between users by being served from a **context path** based on the user's username. 
+In **multi user mode** mock endpoints are uniquely distinguished between users by being served from a **context path** based on the user's **username**. 
 
-To give an example of this, say the user 'bob' creates the mock HTTP endpoint 'GET /hello', once the mock server has been started this will be accessed like so:
+To give an example of this, say the user **bob** creates the mock HTTP endpoint **GET /hello**, once the mock server has been started this mock will be accessible from the endpoint **/bob/hello** like so:
 
 **curl -i -X GET http://localhost:8001/bob/hello**
 
-The system admin user, however will continue to access their endpoints directly from the root context path like so:
+Any mocks created by the **system admin** user will continue to be accessible directly from the root context path **/hello** like so:
 
 **curl -i -X GET http://localhost:8001/hello**

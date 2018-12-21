@@ -8,12 +8,16 @@ This can be useful for:
 
 ***
 
-### Creating an Export
+### Exporting Mocks
 * Open **http://localhost:8000/** in your browser
-* Go to the **HTTP** tab and click **(edit settings)**
+* Go to the **HTTP** tab 
+* From here expand and select any mocks you wish to export by enabling the respective checkbox
+* As soon as you have selected at least 1 mock this will enable the **Export** button.
+* Once you are happy with your selection click the **Export** button and then finally click **Continue** in the confirmation window prompt.
+* Depending on your browser this should now download or prompt you to download a **zip** file containing your selected mocks.
 
 <br />
 
-### Creating an Import
+### Importing Mocks
 
 TODO

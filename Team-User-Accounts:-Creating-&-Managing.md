@@ -1,8 +1,16 @@
 In order to access any **user related tools** within the UI, sMockin must be running with **multi user mode** enabled and you need to be logging in as the **system admin** user.
 
+***
+
+### User Roles
+
+* **SYS_ADMIN**
+* **ADMIN** (currently unavailable)
+* **REGULAR**
+
 Please note, at present users can only be added to the system with a **REGULAR** access level role.
 
-***
+<br />
 
 ### Creating a User
 * Open **http://localhost:8000/** in your browser

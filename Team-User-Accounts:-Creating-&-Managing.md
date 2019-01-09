@@ -26,5 +26,5 @@ Please note, at present users can only be added to the system with a **REGULAR**
     * _Click the **Save** button once done_
   * **Delete** the user 
   * **Reset** the user's **Password**
-    * _This will issue a **reset password link** you should then forward onto the user_
+    * _This will issue a **Password Reset Token** link you should then forward onto the user_
 

@@ -22,6 +22,9 @@ Please note, at present users can only be added to the system with a **REGULAR**
 * From the dashboard, click on your username (in the top right hand corner) and then select **Manage Users** from the drop down menu
 * Locate the user you wish to edit and click the **View** button to open the **View User** window
 * From here you can: 
-  * Change the user's **Username** and/or **Full Name** (simply click the **Save** button once done)
-  * Reset their password (this will issue a reset password link you should forward onto the user)
-  * Delete the user (you will prompted to confirm this action)
+  * Change the user's **Username** and/or **Full Name** 
+    * _Click the **Save** button once done_
+  * **Delete** the user 
+  * **Reset** the user's **Password**
+    * _This will issue a **reset password link** you should then forward onto the user_
+

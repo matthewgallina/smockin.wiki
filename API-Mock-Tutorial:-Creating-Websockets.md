@@ -29,5 +29,13 @@ Again like [Feeding Responses Remotely](https://github.com/mgtechsoftware/smocki
 
 ### Calling the Mock
 
+   - From the dashboard click in the top right hand corner and select **Open WS Client** from the drop down menu.
+   - Within the **WebSocket Client** window enter **/ws** into the **Path** field and click the **Connect** button
+
+   The message **Connection established** should appear in the **Remote Response** after a second or so.
+
+   - From your browser, open another tab and go to **http://localhost:8000/** to open a second instance of the sMockin dashboard.
+   - Under the **HTTP** tab, locate the **/ws** mock in the list and click the **View** button.
+   - On the next page, click on **Active Client Connections** panel...
 
 TODO

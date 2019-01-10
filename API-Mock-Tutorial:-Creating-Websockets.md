@@ -29,13 +29,16 @@ Again like [Feeding Responses Remotely](https://github.com/mgtechsoftware/smocki
 
 ### Calling the Mock
 
-   - From the dashboard click in the top right hand corner and select **Open WS Client** from the drop down menu.
-   - Within the **WebSocket Client** window enter **/ws** into the **Path** field and click the **Connect** button
+  * From the dashboard click in the top right hand corner and select **Open WS Client** from the drop down menu
+  * Within the **WebSocket Client** window enter **/ws** into the **Path** field and click the **Connect** button
 
-   The message **Connection established** should appear in the **Remote Response** after a second or so.
+  The message **Connection established** should appear in the **Remote Response** feed after a second or so.
 
-   - From your browser, open another tab and go to **http://localhost:8000/** to open a second instance of the sMockin dashboard.
-   - Under the **HTTP** tab, locate the **/ws** mock in the list and click the **View** button.
-   - On the next page, click on **Active Client Connections** panel...
+  * From your browser, open another tab and go to **http://localhost:8000/** to open a second instance of the sMockin dashboard
+  * Under the **HTTP** tab, locate the **/ws** mock in the list and click the **View** button.
+  * On the next page, click on **Active Client Connections** panel, which will expand and show an active connection to the mock
+  * From here click on the **Message** button to open the **Push WS Message** window
+  * Enter a value such as **{ "msg" : "hello" }** into **Message Body** field
+  * Lastly click the **Send** button
 
-TODO
+  Return to the original tab in your browser wherre you should now see the message **{ "msg" : "hello" }** appear in the **Remote Response** feed.

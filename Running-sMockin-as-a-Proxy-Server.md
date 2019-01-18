@@ -46,9 +46,9 @@ For this example we'll use the **/helloworld** mock created under the [Getting S
 
 <br />
 
-### Proxying With Rule Based Mocks
+### Proxying with Rule Based Mocks
 
+**HTTP Rules Based** mocks can be configured to only substitute the original response with a mock if the request satisfies a rule condition. 
 
-
-**HTTP Rules Based**
+This can be done by enabling the **Only intercept if rule matched** checkbox, when viewing the **HTTP Rules Based** mock.
 

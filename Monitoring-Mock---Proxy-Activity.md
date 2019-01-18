@@ -5,4 +5,8 @@ This can be useful for:
 * Tracking the exact journey a client made
 * Gaining full visibilty of the request and response such as headers, was the call intercepted by the mock server? etc.
 
+***
+
+### Using the Live Feed
+
 TODO

@@ -40,6 +40,8 @@ For this example we'll use the **/helloworld** mock created under the [Getting S
 
       - Now try making the same call but this time routing it through the sMockin proxy server:
 
-         - **curl -i -X GET http://localhost:8001/helloworld --proxy http://localhost:8010**
+         - **curl -i -X GET http://www.google.com/helloworld --proxy http://localhost:8010**
 
       All being well, the proxy server should have intercepted the call and replaced the original **404** response with response from the **/helloworld** mock.
+
+      A final comment, 

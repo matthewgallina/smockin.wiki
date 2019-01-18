@@ -16,9 +16,9 @@
 
 [click here](https://github.com/mgtechsoftware/smockin/wiki/Importing-&-Exporting-Mocks)
 
-### Monitoring Mock Calls
+### Monitoring Mock & Proxy Activity
 
-[click here](https://github.com/mgtechsoftware/smockin/wiki/Monitoring-Mock-Calls)
+[click here](https://github.com/mgtechsoftware/smockin/wiki/Monitoring-Mock-&-Proxy-Activity)
 
 ### Team User Accounts
 

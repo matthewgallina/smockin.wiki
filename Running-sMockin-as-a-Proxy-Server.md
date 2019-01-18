@@ -52,7 +52,18 @@ It is possible to configure **HTTP Rules Based** mocks to only substitute the or
 
 To expand on this, consider we have the mock **GET /pets** which returns **["cat", "dog", "mouse"]** by default and has a rule to return **["mouse"]** should the following request parameter be present **GET /pets?type=rodent**.
 
+Were there now a real endpoint called **www.google.com/pets** and we were to call this whilst running the request through sMockin as a proxy server, i.e:
 
+   - **curl -i -X GET http://www.google.com/pets --proxy http://localhost:8010**
 
-This can be done by enabling the **Only intercept if rule matched** checkbox, when viewing the **HTTP Rules Based** mock.
+the response would always be intercepted and swapped out with the mock.
 
+We can however change this behavior, so that we receive the original response from **http://www.google.com/pets** and only get a mocked response if the **/pets?type=rodent** is matched. 
+
+To do this: 
+* Open **http://localhost:8000/** in your browser
+* Go to the **HTTP** tab
+* Search for the **HTTP Rules Based** mock in question and click the **View** button
+* At the bottom of the **HTTP Endpoint** page there is a checkbox labelled **Only intercept if rule matched**
+* Enable this (which should disable all of the **Default** based fields) and click **Save** to apply the change
+* Finally restart the mock server to put the change into effect.

@@ -44,4 +44,11 @@ For this example we'll use the **/helloworld** mock created under the [Getting S
 
       All being well, the proxy server should have intercepted the call and replaced the original **404** response with response from the **/helloworld** mock.
 
-      A final comment, 
+<br />
+
+### Proxying With Rule Based Mocks
+
+
+
+**HTTP Rules Based**
+

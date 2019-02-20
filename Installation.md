@@ -32,6 +32,10 @@
 
 <br />
 
+If sMockin does not start up for any reason, then check out the [Troubleshooting Guide](https://github.com/mgtechsoftware/smockin/wiki/Configuration-&-Troubleshooting).
+
+<br />
+
 ### Next Step: 
 [API Mock Tutorial](https://github.com/mgtechsoftware/smockin/wiki/API-Mock-Tutorial)
 

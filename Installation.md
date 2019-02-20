@@ -32,7 +32,7 @@
 
 <br />
 
-If sMockin does not start up for any reason, then check out the [Troubleshooting Guide](https://github.com/mgtechsoftware/smockin/wiki/Configuration-&-Troubleshooting).
+If sMockin does not start up for any reason, after following these steps then please check out the [Troubleshooting Guide](https://github.com/mgtechsoftware/smockin/wiki/Configuration-&-Troubleshooting).
 
 <br />
 

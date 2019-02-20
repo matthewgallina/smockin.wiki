@@ -32,9 +32,11 @@ Examples:
 
 ### Known Startup Issues 
 
-One of the main issues that prevents sMockin from starting up is where there is a conflict of ports caused by other applications already usint these on your system.
+A common issue that prevents sMockin from starting up, is where there is a conflict of ports caused by other applications already having bound to these on your system.
 
-By default sMockin launches a H2 database instance off of port **9095** and then binds to port **8000** itself. If these ports are already in use, then you can change them by editing the **.smockin/app.properties** under your user home directory and amending the following two properties:
+By default sMockin launches a H2 database instance off of port **9095** and then binds to port **8000** itself. 
+
+If these ports are already in use, then you can change them by editing the **.smockin/app.properties** under your user home directory and amending the following two properties:
 
 - H2_PORT = 9095
 - APP_PORT = 8000

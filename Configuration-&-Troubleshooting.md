@@ -39,5 +39,5 @@ By default sMockin launches a H2 database instance off of port **9095** and then
 - H2_PORT = 9095
 - APP_PORT = 8000
 
-
+Once done you will need to restart sMockin to put this into effect.
 

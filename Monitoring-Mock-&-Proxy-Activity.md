@@ -9,4 +9,9 @@ This can be useful for:
 
 ### Using the Live Feed
 
-TODO
+* Open **http://localhost:8000/** in your browser.
+* Click on **Tools** in the top right hand corner and select **HTTP Live Feed**.
+* This will open a new window and initiate the request listener.
+* Lastly to see a call appear in the feed:
+
+   - Open a terminal window and run the cURL command: curl -i -X GET http://localhost:8001/helloworld

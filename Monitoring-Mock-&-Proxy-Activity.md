@@ -16,4 +16,4 @@ This can be useful for:
 
    - Open a terminal window and run the cURL command: **curl -i -X GET http://localhost:8001/helloworld**
 
-A new item should appear in the feed's list; clicking on this will display details of both the inbound request and outbound response from the call.
+A new item should appear in the feed's list. Clicking on this will display details of both the inbound request and outbound response from the call.

@@ -13,6 +13,10 @@ Details on how to install sMockin can be found here [Installation](https://githu
    * Select **GET** under the **Method** field
    * Ensure **HTTP Sequenced Based** is selected as the mock type
 
+<p align="center">
+  <img src="https://github.com/mgtechsoftware/smockin/blob/master/public/image/wiki/getting_started/get_started_1.png" width="600" />
+</p>
+
 * Click the **Add Seq Response** button
 * In the **New Sequenced Response** window enter:
 
@@ -22,11 +26,29 @@ Details on how to install sMockin can be found here [Installation](https://githu
    * Set **Occurrence** to **1**
    * Leave the **Response Headers** empty
 
+<p align="center">
+  <img src="https://github.com/mgtechsoftware/smockin/blob/master/public/image/wiki/getting_started/get_started_2.png" width="600" />
+</p>
+
 * Click the **Add** button (which will close the window)
 * Finally click **Save** button on the **New HTTP Endpoint** page
+
+<p align="center">
+  <img src="https://github.com/mgtechsoftware/smockin/blob/master/public/image/wiki/getting_started/get_started_3.png" width="600" />
+</p>
+
 * The new mock **/helloworld**, should now be present under the **HTTP** tab in the dashboard
 * Clicking on this will reveal the **Deployment Status** of the mock to either **OFFLINE** or **PENDING** if the mock server is already running
+
+<p align="center">
+  <img src="https://github.com/mgtechsoftware/smockin/blob/master/public/image/wiki/getting_started/get_started_4.png" width="600" />
+</p>
+
 * To deploy the mock to the mock server, click the **play** button (or stop and then start if the server is already running)
+
+<p align="center">
+  <img src="https://github.com/mgtechsoftware/smockin/blob/master/public/image/wiki/getting_started/get_started_5.png" width="600" />
+</p>
 
 <br />
 

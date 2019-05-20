@@ -52,8 +52,6 @@ Details on how to install sMockin can be found here [Installation](https://githu
   <img src="https://github.com/mgtechsoftware/smockin/blob/master/public/image/wiki/getting_started/get_started_5.png" width="900" />
 </p>
 
-<br />
-
 ### Calling the Mock
 
    - Open a terminal window and run the cURL command: 

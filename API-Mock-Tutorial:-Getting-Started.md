@@ -33,6 +33,8 @@ Details on how to install sMockin can be found here [Installation](https://githu
 * Click the **Add** button (which will close the window)
 * Finally click **Save** button on the **New HTTP Endpoint** page
 
+<br />
+
 <p align="center">
   <img src="https://github.com/mgtechsoftware/smockin/blob/master/public/image/wiki/getting_started/get_started_3.png" width="900" />
 </p>
@@ -56,6 +58,10 @@ Details on how to install sMockin can be found here [Installation](https://githu
 
    - Open a terminal window and run the cURL command: 
       - **curl -i -X GET http://localhost:8001/helloworld**
+
+<p align="center">
+  <img src="https://github.com/mgtechsoftware/smockin/blob/master/public/image/wiki/getting_started/get_started_6.png" width="600" />
+</p>
 
    - Alternatively simply open a browser and go to **http://localhost:8001/helloworld** which should display the "Hello World!" json response. 
 

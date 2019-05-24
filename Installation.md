@@ -3,8 +3,8 @@
 
 1. Ensure you have **Java 8** and **Maven 3** installed (and available on your PATH)
 2. Run: **git clone https://github.com/mgtechsoftware/smockin.git**
-3. Run: **install.sh** (or install.bat if using windows)
-4. Run: **start.sh** (start.bat for windows)
+3. Run: **install.sh** (or **install.bat** if using windows)
+4. Run: **start.sh** (**start.bat** for windows)
 5. Open **http://localhost:8000/** in your browser
 
 <br />

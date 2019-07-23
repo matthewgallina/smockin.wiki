@@ -33,3 +33,7 @@
 ### Creating FTP Repos
 
 [click here](https://github.com/mgtechsoftware/smockin/wiki/API-Mock-Tutorial:-Creating-FTP-Repos)
+
+### Returning Dynamic Fields
+
+[click here](https://github.com/mgtechsoftware/smockin/wiki/API-Mock-Tutorial:-Returning-Dynamic-Fields)

@@ -16,24 +16,24 @@
 
 ### Using Binary:
 
-1. Ensure you have **Java 8** installed (and available on your PATH)
-2. Open **http://www.smockin.com/#download** in your browser
-3. Download the **Binary** version
-4. Unpack the downloaded zip file to a suitable location
-5. Run: **install.sh**
-6. Run: **start.sh**
-7. Open **http://localhost:8000/** in your browser
+- Ensure you have **Java 8** installed (and available on your PATH)
+- Open **http://www.smockin.com/#download** in your browser
+- Download the **Binary** version
+- Unpack the downloaded zip file to a suitable location
+- Run: **install.sh**
+- Run: **start.sh**
+- Open **http://localhost:8000/** in your browser
 
 <br />
 
 ### Using Standalone:
 
-1. Open **http://www.smockin.com/#download** in your browser
-2. Download the **Standalone** version
-3. Unpack the downloaded zip file to a suitable location
-4. Run: **install.sh**
-5. Run: **start.sh**
-6. Open **http://localhost:8000/** in your browser
+- Open **http://www.smockin.com/#download** in your browser
+- Download the **Standalone** version
+- Unpack the downloaded zip file to a suitable location
+- Run: **install.sh**
+- Run: **start.sh**
+- Open **http://localhost:8000/** in your browser
 
 <br />
 

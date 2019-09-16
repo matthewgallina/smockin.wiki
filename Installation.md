@@ -1,11 +1,16 @@
 
 ### From Source:
 
-1. Ensure you have **Java 8** and **Maven 3** installed (and available on your PATH)
-2. Run: **git clone https://github.com/mgtechsoftware/smockin.git**
-3. Run: **install.sh** (or **install.bat** if using windows)
-4. Run: **start.sh** (**start.bat** for windows)
-5. Open **http://localhost:8000/** in your browser
+- Ensure you have **Java 8** and **Maven 3** installed (and available on your PATH)
+- Run the command: **git clone https://github.com/mgtechsoftware/smockin.git**
+
+  Linux / Mac Users
+    - Execute the file: **./run.sh**
+
+  Windows Users
+    - Execute the file: **install.bat** followed by **start.bat**
+
+- Lastly open **http://localhost:8000/** in your browser to access the sMockin dashboard
 
 <br />
 

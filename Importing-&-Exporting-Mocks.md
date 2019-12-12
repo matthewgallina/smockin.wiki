@@ -9,7 +9,7 @@ This can be useful for:
 ***
 
 ### Exporting Mocks
-* Open **http://localhost:8000/** in your browser
+* Open **http://localhost:8000/index.html** in your browser
 * Go to the **HTTP** tab 
 * From here expand and select any mocks you wish to export by ticking the record's checkbox
 * (To export all mocks simply click the **select all** link)
@@ -21,7 +21,7 @@ This can be useful for:
 
 ### Importing Mocks
 
-* Open **http://localhost:8000/** in your browser
+* Open **http://localhost:8000/index.html** in your browser
 * Go to the **HTTP** tab and click the **Import** button
 * From the **HTTP Import Manager** window select **sMockin** as the **Import Type**
 * Click the **Select sMockin File...** button and locate the sMockin export **zip** file you wish to import

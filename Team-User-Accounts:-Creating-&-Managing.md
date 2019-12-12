@@ -13,7 +13,7 @@ Please note, at present users can only be added to the system with a **REGULAR**
 <br />
 
 ### Creating a User
-* Open **http://localhost:8000/** in your browser
+* Open **http://localhost:8000/index.html** in your browser
 * From the dashboard, click on your username (in the top right hand corner) and then select **Manage Users** from the drop down menu
 * Click the **Add User** button to open the **New User** window
 * Fill out the following fields:
@@ -26,7 +26,7 @@ Please note, at present users can only be added to the system with a **REGULAR**
 <br />
 
 ### Amending User / Resetting Password
-* Open **http://localhost:8000/** in your browser
+* Open **http://localhost:8000/index.html** in your browser
 * From the dashboard, click on your username (in the top right hand corner) and then select **Manage Users** from the drop down menu
 * Locate the user you wish to edit and click the **View** button to open the **View User** window
 * From here you can: 

@@ -10,7 +10,7 @@
   Windows Users
     - Execute the file: **install.bat** followed by **start.bat**
 
-- Lastly open **http://localhost:8000/** in your browser to access the sMockin dashboard
+- Lastly open **http://localhost:8000/index.html** in your browser to access the sMockin dashboard
 
 <br />
 
@@ -22,7 +22,7 @@
 - Unpack the downloaded zip file to a suitable location
 - Run: **install.sh**
 - Run: **start.sh**
-- Open **http://localhost:8000/** in your browser
+- Open **http://localhost:8000/index.html** in your browser
 
 <br />
 
@@ -33,7 +33,7 @@
 - Unpack the downloaded zip file to a suitable location
 - Run: **install.sh**
 - Run: **start.sh**
-- Open **http://localhost:8000/** in your browser
+- Open **http://localhost:8000/index.html** in your browser
 
 <br />
 

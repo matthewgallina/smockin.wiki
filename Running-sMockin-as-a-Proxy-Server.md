@@ -10,7 +10,7 @@ This can be useful in the following 2 scenarios:
 ***
 
 ### Enabling the sMockin Proxy Server
-* Open **http://localhost:8000/** in your browser
+* Open **http://localhost:8000/index.html** in your browser
 * Go to the **HTTP** tab and click **(edit settings)**
 * In the **HTTP Mock Server Config** window, check the **Enable Proxy Server** checkbox
 * Click the **Save** button
@@ -61,7 +61,7 @@ the response would always be intercepted and swapped out with the mock.
 We can however change this behavior, so that we receive the original response from **http://www.google.com/pets** and only get a mocked response if the **/pets?type=rodent** is matched. 
 
 To do this: 
-* Open **http://localhost:8000/** in your browser
+* Open **http://localhost:8000/index.html** in your browser
 * Go to the **HTTP** tab
 * Search for the **HTTP Rules Based** mock in question and click the **View** button
 * At the bottom of the **HTTP Endpoint** page there is a checkbox labelled **Only intercept if rule matched**

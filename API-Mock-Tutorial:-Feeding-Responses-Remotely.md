@@ -9,7 +9,7 @@ To offer further explanation, this type of mock essentially utilizes 2 part:
 
 
 ### Creating the Mock
-* Open **http://localhost:8000/** in your browser
+* Open **http://localhost:8000/index.html** in your browser
 * Under the **HTTP** tab click the **New HTTP Endpoint** button
 * From the **New HTTP Endpoint** page: 
 

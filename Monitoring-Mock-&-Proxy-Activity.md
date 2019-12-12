@@ -9,7 +9,7 @@ This can be useful for:
 
 ### Using the Live Feed
 
-* Open **http://localhost:8000/** in your browser.
+* Open **http://localhost:8000/index.html** in your browser.
 * Click on **Tools** in the top right hand corner and select **HTTP Live Feed**.
 * This will open a new window and initiate the request listener.
 * Lastly to see a call appear in the feed:

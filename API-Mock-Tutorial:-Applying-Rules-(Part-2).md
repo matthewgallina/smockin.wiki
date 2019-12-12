@@ -6,7 +6,7 @@ In this section we will look at extending the **/auth** endpoint by adding furth
 
 ### Updating the Mock
 
-* Open **http://localhost:8000/** in your browser
+* Open **http://localhost:8000/index.html** in your browser
 * Under the **HTTP** tab, locate the mock **/auth** and click the **View** button
 * From the **HTTP Endpoint** page, click on the **Add Rule** button
 * In the **New Rule** window enter the following:

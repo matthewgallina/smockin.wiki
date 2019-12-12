@@ -7,7 +7,7 @@ In this section we will explore how to use **Sequences** and apply this to the *
 
 ### Updating the Mock
 
-* Open **http://localhost:8000/** in your browser
+* Open **http://localhost:8000/index.html** in your browser
 * Under the **HTTP** tab, locate the mock **/helloworld** and click the **View** button
 * From the **HTTP Endpoint** page, click on the **Add Seq Response** button
 * In the **New Sequenced Response** window enter:

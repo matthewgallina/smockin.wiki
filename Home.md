@@ -8,7 +8,7 @@
 
 [click here](https://github.com/mgtechsoftware/smockin/wiki/API-Mock-Tutorial)
 
-### Running sMockin as a Proxy Server (only available up to v1.7.0)
+### Running sMockin as a Proxy Server (available up to v1.7)
 
 [click here](https://github.com/mgtechsoftware/smockin/wiki/Running-sMockin-as-a-Proxy-Server)
 

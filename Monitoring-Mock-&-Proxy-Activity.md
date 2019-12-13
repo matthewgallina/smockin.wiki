@@ -1,3 +1,6 @@
+
+### Please note this feature is no longer available after v1.7.0.
+
 sMockin provides a **HTTP Live Feed** allowing you to view all traffic (request and response) made to both the **Mock** and **Proxy** servers.
 
 This can be useful for: 

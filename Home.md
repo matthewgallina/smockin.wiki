@@ -1,3 +1,9 @@
+Please note this Wiki is no longer actively maintained. 
+
+For the latest help and guides please visit https://help.smockin.com instead
+
+<br />
+
 # sMockin Wiki & Help
 
 ### Installation

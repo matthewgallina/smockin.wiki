@@ -1,6 +1,6 @@
 Please note this Wiki is no longer actively maintained. 
 
-For the latest guides and help with using sMockin, please visit https://help.smockin.com
+For the latest guides and help with using sMockin, please visit https://www.smockin.com/help
 
 <br />
 
